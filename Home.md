@@ -1,6 +1,12 @@
 # Projet - Pendu JS
 
-#### Réunions de projet:
-Ici seront mit à l'écrit les résumés des réunions de projets.
+#### Le projet:
+Le projet est réalisé par des élèves du DUT Informatique de l'[IUT de Rodez](http://www.iut-rodez.fr/).
+Il consiste en la création d'un jeu du pendu pour le Web. Le projet ne consiste pas juste en la création d'un jeu du pendu qui est très simple en soit mais fera aussi intervenir de la programmation côté serveur.
 
-- [30/03/2017](https://github.com/422404/Pendu-JS/wiki/Reunion-Projet-30-03-2017)
+#### L'équipe:
+L'équipe est composée de quatre membres:
+- Elyan Poujol
+- Pierre Romestant
+- Aleksandr Vassilyev
+- Morgane Tuffery
