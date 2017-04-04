@@ -2,9 +2,10 @@
 ### Pour la rentrée:
 ##### Définir:
 - 1 "chef de projet" ou coach
-- 1 gestionnaire de config - outils de comm.
-                           - outils de dev. (ex: node.js)
-                           - référentiels (ex: Git, SVN)
+- 1 gestionnaire de config 
+    - outils de comm.
+    - outils de dev. (ex: node.js)
+    - référentiels (ex: Git, SVN)
 - 1 secrétaire (s'assure de la version de la doc + compte rendu de réunion)
 
 ---
@@ -16,9 +17,9 @@
 ##### Réfléchir... 
 ...à un modèle, voire le coder. Il faudra **confronter** des idées !
 
-1 Modéliser
-2 Coder en Java ou JS
-3 Déssiner
+1Modéliser
+2Coder en Java ou JS
+3Déssiner
 
 ---
 ##### Pour la seconde réunion:
