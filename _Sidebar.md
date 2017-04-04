@@ -1,6 +1,7 @@
-> #### Menu
-<u>[Accueil](https://github.com/422404/Pendu-JS/wiki)</u>
+> ### Navigation
+[Accueil](https://github.com/422404/Pendu-JS/wiki)
 <br />
 [Réunions](www.exemple.com)
-[Liens utiles](www.exemple.com)</u>
+<br />
+[Liens utiles](www.exemple.com)
 
