@@ -17,9 +17,9 @@
 ##### Réfléchir... 
 ...à un modèle, voire le coder. Il faudra **confronter** des idées !
 
-1Modéliser
-2Coder en Java ou JS
-3Déssiner
+1. Modéliser
+2. Coder en Java ou JS
+3. Déssiner
 
 ---
 ##### Pour la seconde réunion:
