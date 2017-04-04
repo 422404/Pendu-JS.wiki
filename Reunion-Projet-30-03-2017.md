@@ -22,9 +22,9 @@
 3. Déssiner
 
 ---
-##### Pour la seconde réunion:
+### Pour la seconde réunion:
 - Faire une charte graphique
 
 ---
-##### Divers:
+### Divers:
 - Discuter avec serveur: Ajax
