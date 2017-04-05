@@ -15,7 +15,7 @@
 
 ---
 ##### Réfléchir... 
-...à un modèle, voire le coder. Il faudra **confronter** des idées !
+...à un modèle, voire le coder. Il faudra **confronter** <u>des</u> idée<u>s</u> !
 
 1. Modéliser
 2. Coder en Java ou JS
