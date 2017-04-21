@@ -12,6 +12,7 @@
 * Gain de titres (en fonction d'un score global)
 * Gain de skins (en fonction d'un score global)
 * Historiques des highscores (personnels ou globaux)
+<br />
 
 #### Compte
 * Système de question secrète en cas d'oubli du mot de passe
